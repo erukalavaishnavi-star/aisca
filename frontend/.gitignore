@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+.vercel/
+.netlify/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
